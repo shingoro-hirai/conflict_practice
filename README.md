@@ -1,4 +1,7 @@
 # conflict_practice
 練習用
-this is a change made in feature2 branch.
+## Feature1
+This is a change made in feature2 branch.
 
+## Feature2
+This is a change made in feature1 branch.
